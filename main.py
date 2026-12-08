@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""AI Shorts formula: caption highlight is reserved for numbers and money."""
+"""AI Shorts formula: caption highlight reserved for numbers, money, times.
+
+The scarce highlight trains viewers to scan for the payoff figures.
+"""
 import os
 
 ENTRY = (
